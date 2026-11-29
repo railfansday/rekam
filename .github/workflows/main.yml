@@ -25,7 +25,7 @@ jobs:
 
       - name: Run screen recorder script
         env:
-          YOUTUBE_URL: "https://rojadirectago.org/embed/eventos.html?r=aHR0cHM6Ly90di05MC5jb20vZHJtL3RudHNwb3J0czQucGhw"
+          YOUTUBE_URL: "https://rojadirectaweb.org/embed/eventos.html?r=aHR0cHM6Ly90dmY5MC5jb20vY2FuYWwucGhwP3N0cmVhbT1lc3Bu"
           OUTPUT_FILE: "rekaman_layar.mp4"
           DURATION_SECONDS: "3300"
           FPS: "15"
